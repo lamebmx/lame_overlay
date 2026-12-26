@@ -12,14 +12,18 @@ EGIT_REPO_URI="https://github.com/KerJoe/ksystemstats_scripts.git"
 LICENSE="GPL-3+"
 SLOT="0"
 
+BDEPEND="
+	kde-frameworks/extra-cmake-modules:0
+"
+
 DEPEND="
 	dev-qt/qtbase:6
-	kde-frameworks/extra-cmake-modules:6
 	kde-frameworks/kcoreaddons:6
 	kde-frameworks/ki18n:6
 	kde-plasma/libksysguard:6
 	sys-apps/lm-sensors
 "
+
 RDEPEND="${DEPEND}
 	kde-plasma/ksystemstats:6
 "
